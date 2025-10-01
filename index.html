@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>Safera — Smart Disaster Management & Emergency Response</title>
+  <meta name="description" content="Safera: AI/ML powered Disaster Management App with IoT sensors, safe navigation, and comprehensive emergency response features" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-brand">
+        <span class="brand-icon">🛡️</span>
+        <span class="brand-text">Safera</span>
+      </div>
+      <div class="nav-menu" id="nav-menu">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#screens" class="nav-link">Screens</a>
+        <a href="#features" class="nav-link">Features</a>
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+          <span class="theme-icon">🌙</span>
+        </button>
+      </div>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+  <!-- Header / Landing -->
+  <header id="home" class="hero section reveal fade-in">
+    <div class="container hero__content">
+      <h1 class="app-name">Safera</h1>
+      <p class="tagline">Smart Disaster Management &amp; Emergency Response App</p>
+      <p class="hero-subtitle">AI/ML powered with IoT sensors, safe navigation, and comprehensive emergency response features</p>
+      <div class="hero__cta">
+        <a href="#features" class="btn primary">Explore Features</a>
+        <a href="#screens" class="btn ghost">View App Screens</a>
+      </div>
+    </div>
+    <div class="hero__bg" aria-hidden="true"></div>
+  </header>
+
+  <!-- Features -->
+  <section id="features" class="section reveal slide-up">
+    <div class="container">
+      <h2 class="section-title">Comprehensive Features</h2>
+      <p class="section-subtitle">Built for Smart India Hackathon with GovTech-first design</p>
+      
+      <!-- Existing Features -->
+      <div class="features-category">
+        <h3 class="category-title">Core Platform Features</h3>
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-emoji" aria-hidden="true">👥</div>
+            <h3>Role-based Access</h3>
+            <p>Admin, Teacher, Student roles with tailored interfaces and permissions.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-emoji" aria-hidden="true">📚</div>
+            <h3>Learning Modules</h3>
+            <p>Interactive courses, quizzes, rapid fire, and virtual drills for disaster preparedness.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-emoji" aria-hidden="true">🎯</div>
+            <h3>Live Drills</h3>
+            <p>Teachers conduct real-time emergency drills with student participation tracking.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-emoji" aria-hidden="true">🏆</div>
+            <h3>Gamification</h3>
+            <p>Certificates, badges, and redeemable goodies to encourage learning and preparedness.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-emoji" aria-hidden="true">🚨</div>
+            <h3>Alerts & Directory</h3>
+            <p>Emergency alerts and comprehensive contact directory for quick access.</p>
+          </article>
+        </div>
+      </div>
+
+      <!-- New Student Innovation Features -->
+      <div class="features-category">
+        <h3 class="category-title">Before Disaster</h3>
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-emoji" aria-hidden="true">📡</div>
+            <h3>IoT Sensor Alerts</h3>
+            <p>Real-time monitoring for fire, flood, earthquake with instant risk mitigation tips.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-emoji" aria-hidden="true">🤖</div>
+            <h3>AI/ML Predictions</h3>
+            <p>Predictive analytics for early warning and risk assessment using cloud-first architecture.</p>
+          </article>
+        </div>
+      </div>
+
+      <div class="features-category">
+        <h3 class="category-title">During Disaster</h3>
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-emoji" aria-hidden="true">🗺️</div>
+            <h3>Safe Path Navigation</h3>
+            <p>Admin pre-configured safe routes with real-time updates and alternative paths.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-emoji" aria-hidden="true">⚡</div>
+            <h3>SOS Button</h3>
+            <p>One-tap emergency dispatch with precise location and context sharing.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-emoji" aria-hidden="true">📱</div>
+            <h3>Quick Help Access</h3>
+            <p>Instant access to emergency contacts, first aid guides, and survival tips.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-emoji" aria-hidden="true">🔴</div>
+            <h3>Live Alerts</h3>
+            <p>Real-time incident notifications and safety updates tailored to your location.</p>
+          </article>
+        </div>
+      </div>
+
+      <div class="features-category">
+        <h3 class="category-title">After Disaster</h3>
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-emoji" aria-hidden="true">🤝</div>
+            <h3>NGO & Government Info</h3>
+            <p>Comprehensive directory of relief organizations and government assistance schemes.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-emoji" aria-hidden="true">📞</div>
+            <h3>Relief Contacts</h3>
+            <p>Direct access to post-disaster relief contacts and recovery support services.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-emoji" aria-hidden="true">🔄</div>
+            <h3>Recovery Guidance</h3>
+            <p>Step-by-step recovery assistance and resource coordination for affected communities.</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- App Screens Showcase -->
+  <section id="screens" class="section light reveal slide-up">
+    <div class="container">
+      <h2 class="section-title">App Screens</h2>
+      <p class="section-subtitle">Scroll inside long screens to explore full flows.</p>
+
+      <div class="phone-gallery">
+        <figure class="phone">
+          <div class="phone__bezel">
+            <div class="phone__notch" aria-hidden="true"></div>
+            <div class="phone__screen">
+              <img src="screens/1.png" alt="Screen 1" loading="lazy" />
+            </div>
+          </div>
+          <figcaption>Screen 1</figcaption>
+        </figure>
+
+        <figure class="phone">
+          <div class="phone__bezel">
+            <div class="phone__notch" aria-hidden="true"></div>
+            <div class="phone__screen">
+              <img src="screens/2.png" alt="Screen 2" loading="lazy" />
+            </div>
+          </div>
+          <figcaption>Screen 2</figcaption>
+        </figure>
+
+        <figure class="phone">
+          <div class="phone__bezel">
+            <div class="phone__notch" aria-hidden="true"></div>
+            <div class="phone__screen">
+              <img src="screens/3.png" alt="Screen 3" loading="lazy" />
+            </div>
+          </div>
+          <figcaption>Screen 3</figcaption>
+        </figure>
+
+        <figure class="phone">
+          <div class="phone__bezel">
+            <div class="phone__notch" aria-hidden="true"></div>
+            <div class="phone__screen">
+              <img src="screens/4.png" alt="Screen 4" loading="lazy" />
+            </div>
+          </div>
+          <figcaption>Screen 4</figcaption>
+        </figure>
+
+        <figure class="phone">
+          <div class="phone__bezel">
+            <div class="phone__notch" aria-hidden="true"></div>
+            <div class="phone__screen">
+              <img src="screens/5.png" alt="Screen 5" loading="lazy" />
+            </div>
+          </div>
+          <figcaption>Screen 5</figcaption>
+        </figure>
+
+        <figure class="phone">
+          <div class="phone__bezel">
+            <div class="phone__notch" aria-hidden="true"></div>
+            <div class="phone__screen">
+              <img src="screens/6.png" alt="Screen 6" loading="lazy" />
+            </div>
+          </div>
+          <figcaption>Screen 6</figcaption>
+        </figure>
+
+        <figure class="phone">
+          <div class="phone__bezel">
+            <div class="phone__notch" aria-hidden="true"></div>
+            <div class="phone__screen">
+              <img src="screens/7.png" alt="Screen 7" loading="lazy" />
+            </div>
+          </div>
+          <figcaption>Screen 7</figcaption>
+        </figure>
+
+        <figure class="phone">
+          <div class="phone__bezel">
+            <div class="phone__notch" aria-hidden="true"></div>
+            <div class="phone__screen">
+              <img src="screens/8.png" alt="Screen 8" loading="lazy" />
+            </div>
+          </div>
+          <figcaption>Screen 8</figcaption>
+        </figure>
+
+        <figure class="phone">
+          <div class="phone__bezel">
+            <div class="phone__notch" aria-hidden="true"></div>
+            <div class="phone__screen">
+              <img src="screens/9.png" alt="Screen 9" loading="lazy" />
+            </div>
+          </div>
+          <figcaption>Screen 9</figcaption>
+        </figure>
+
+        <figure class="phone">
+          <div class="phone__bezel">
+            <div class="phone__notch" aria-hidden="true"></div>
+            <div class="phone__screen">
+              <img src="screens/10.png" alt="Screen 10" loading="lazy" />
+            </div>
+          </div>
+          <figcaption>Screen 10</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+
+  <footer class="footer section">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <span class="brand-icon">🛡️</span>
+          <span class="brand-text">Safera</span>
+        </div>
+        <p class="footer-text">© 2025 Safera Team | Smart India Hackathon</p>
+        <p class="footer-subtitle">GovTech-first design for scalable, inclusive, citizen-impact focused disaster management</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  
+</body>
+</html>
+
+
